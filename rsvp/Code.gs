@@ -35,7 +35,7 @@ const FALLBACK_PARTIES = [
   { id: 'samara-austin', members: ["Samara Stump", "Austin Stump"] },
   { id: 'kailey', members: ["Kailey Shropshire"] },
   { id: 'jackie', members: ["Jackie Morrison"] },
-  { id: 'christa-greg-ava-michael', members: ["Christa Joyce", "Greg Joyce", "Ava Joyce", "Michael Joyce"] },
+  { id: 'christa-greg-ava-michael', members: ["Christa Joyce", "Greg Joyce", "Michael Joyce"] },
   { id: 'heather-jeff-ian-vincent', members: ["Heather Dirito", "Jeff Dirito", "Ian Dirito", "Vincent Dirito"] },
   { id: 'pj-shanna', members: ["Phil Mastrangelo", "Shanna Mastrangelo"] },
   { id: 'amy-randy-esther-jackson', members: ["Amy Blount", "Randy Blount", "Esther Blount", "Matthew Jackson"] },
@@ -49,6 +49,8 @@ const FALLBACK_PARTIES = [
   { id: 'kadence-steaven', members: ["Kadence Stokes", "Steaven"] },
   { id: 'matthew', members: ["Matthew Hofmann"] },
   { id: 'regon', members: ["Reagan Stancliff"] },
+  { id: 'cora-kim', members: ["Cora Kim"] },
+  { id: 'skip-reeder', members: ["Skip Reeder"] },
 ];
 
 let LIST_ = null;

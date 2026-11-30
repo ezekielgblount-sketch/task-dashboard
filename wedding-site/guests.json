@@ -111,7 +111,6 @@
       "members": [
         "Christa Joyce",
         "Greg Joyce",
-        "Ava Joyce",
         "Michael Joyce"
       ]
     },
@@ -221,6 +220,18 @@
       "members": [
         "Reagan Stancliff"
       ]
+    },
+    {
+      "id": "cora-kim",
+      "members": [
+        "Cora Kim"
+      ]
+    },
+    {
+      "id": "skip-reeder",
+      "members": [
+        "Skip Reeder"
+      ]
     }
   ],
   "renamed": {
@@ -271,7 +282,6 @@
     "christa-greg-ava-michael": {
       "Christa": "Christa Joyce",
       "Greg": "Greg Joyce",
-      "Ava": "Ava Joyce",
       "Michael": "Michael Joyce"
     },
     "heather-jeff-ian-vincent": {
